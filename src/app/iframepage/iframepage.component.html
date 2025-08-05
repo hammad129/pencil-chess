@@ -1,0 +1,10 @@
+<div class="chess-container" [class.disabled]="isDisabled">
+  <ngx-chess-board #board 
+    [size]="400"
+    [freeMode]="false"
+    [lightTileColor]="'#f0d9b5'"
+    [darkTileColor]="'#b58863'"
+    [reverse]="player === 'black'"
+    (moveChange)="onMove()">
+  </ngx-chess-board>
+</div>
